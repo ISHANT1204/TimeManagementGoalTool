@@ -2,7 +2,7 @@
 
 A Java Swing desktop application for creating personal goals, setting target hours and deadlines, recording time spent, and reviewing progress. It uses MySQL for persistent storage and JDBC for database access.
 
-> This is a GUI-based Java project. It does not use Servlets. The Review 2 rubric shared with the team contains a “Servlet Implementation” item under Java GUI projects; confirm with the faculty how that item applies to a Swing desktop project. Do not present Swing/JDBC as Servlet implementation.
+> This is a GUI-based Java project. 
 
 ## Technology
 
@@ -75,8 +75,7 @@ TimeManagementGoalTool_Final/
 
 1. Open MySQL Workbench and connect to your local MySQL server.
 2. Open `database/schema.sql` and execute it. It creates `time_management_db` and the four tables if they do not already exist.
-3. The application checks for missing tables at startup and ensures the Admin and generic User demo accounts plus goal settings exist. On an earlier classroom database, the prior demo-user account is migrated to the generic User account without deleting its existing goals/time records.
-
+3. The application checks for missing tables at startup and ensures the Admin and generic User demo accounts plus goal settings exist.
 Tables:
 
 - `users` — account details and role
@@ -94,7 +93,6 @@ The application reads its database settings from environment variables:
 | `DB_USER` | `root` | MySQL username |
 | `DB_PASSWORD` | empty | MySQL password |
 
-**Do not put your database password in source code or commit it to GitHub.**
 
 ### IntelliJ setup
 
@@ -128,11 +126,9 @@ At first startup, the application ensures these demo accounts exist:
 | Admin | `admin@gmail.com` | `admin123` |
 | User | `user@gmail.com` | `user123` |
 
-Change these demo passwords before using the application outside a classroom demonstration. If your existing database already contains these accounts in the earlier plain-text format, the application accepts the original password once and upgrades it to a PBKDF2 hash after successful authentication.
+Change these demo passwords before using the application outside demonstration. If your existing database already contains these accounts in the earlier plain-text format, the application accepts the original password once and upgrades it to a PBKDF2 hash after successful authentication.
 
 ## Notes for review and demonstration
 
 - The app is a Java Swing GUI project; it is not a Servlet/web project.
 - The GUI and database operations are intended for a local MySQL instance.
-- The project should be compiled and run on the team's target computer before screenshots or final claims are made.
-- Check the faculty's interpretation of the Servlet item in the GUI rubric before describing that criterion as satisfied.
