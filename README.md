@@ -3,7 +3,6 @@
 
 A Java desktop application for setting personal goals, managing deadlines, recording time spent on goals, and monitoring progress.
 
-This is a student group project currently under development.
 
 ## Project Details
 
@@ -29,7 +28,7 @@ src/
 
 The repository currently contains the initial application structure, model classes, database-access classes, service classes, a progress-tracking interface, and initial Swing screens.
 
-The application is still being developed. Some dashboard functions and screens remain to be completed and tested.
+The application is still being developed. Some dashboard functions and screens are under development.
 
 ## Requirements
 
@@ -106,7 +105,11 @@ Do not publish your actual database password.
 
 ## Team
 
-This project is being developed by a group of four students.
+This project is being developed by Team GG.
+Members:- Ishant Sharma
+          Anshika Gupta
+          Naincy Yadav
+          Aksh 
 
 ## Project Status
 
